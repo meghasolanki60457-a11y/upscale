@@ -1,0 +1,51 @@
+@media screen and(max-width:1440px){
+img.real {
+    height: 309px;
+}
+
+}    
+
+@media screen and (max-width:1025px){
+   
+    a.across:after {
+    left: 0;
+    right: }
+    img.red{
+    width: 100%;
+   
+}
+ul#myTab {
+    overflow: auto;
+}
+ul.peak {
+    left: 136px;
+  
+    top:0;}
+
+ul.record{width:auto;}
+.real {
+    display: flex;
+    justify-content: start;
+    width: 100%;
+}
+ ul.rest {
+    overflow:scroll;
+    
+}
+}
+@media screen and (max-width:520px) {
+    div.disk{height: 100%;}
+    span.mean{height: 39px;}
+  
+
+}
+@media screen and (max-width:768px)   {
+    img.red{height: 204px !important;}
+    img.award{height: auto;}
+   p.flask{width: 69%;}
+    p.green {
+    width: 100%;
+}
+ul.peak{width: 100%;}
+
+}
